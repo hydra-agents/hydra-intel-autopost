@@ -1,0 +1,24 @@
+name: Extend Instagram token
+on:
+  schedule:
+    - cron: "0 2 1,15 * *"     # twice a month; the token lasts 60 days
+  workflow_dispatch:
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Extend the token
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python refresh_token.py "$RUNNER_TEMP/t"
+      - name: Save it back into the repo secret
+        env:
+          GH_TOKEN: ${{ secrets.SECRETS_PAT }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "::warning::SECRETS_PAT is not set, so the extended token could not be saved. See SETUP.md step 5."; exit 0; fi
+          gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/t"
+          rm -f "$RUNNER_TEMP/t"

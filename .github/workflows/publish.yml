@@ -1,0 +1,37 @@
+name: Publish to Instagram
+on:
+  schedule:
+    - cron: "5,35 * * * *"     # checks twice an hour; posts only when an item is due
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test only, post nothing"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publish what is due
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          MEDIA_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/media/
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: python publish.py
+      - name: Save the record of what was posted
+        if: always()
+        run: |
+          git config user.name "autopost"
+          git config user.email "autopost@users.noreply.github.com"
+          git add posted.json
+          git diff --cached --quiet || (git commit -m "Record posted items" && git push)
