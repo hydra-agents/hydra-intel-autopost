@@ -1,0 +1,193 @@
+[
+ {
+  "id": "01_Sun-13-Dec_1130_reel",
+  "when": "2026-12-13T11:30:00+05:30",
+  "type": "reel",
+  "ai_label": true,
+  "caption": "4 ways we get you facts, not assumptions: due diligence, digital assets, field operations and narrative control.\nFor when you need certainty before you act.\nStart a case through the link in bio.\n\n#privateintelligence #investigations #duediligence",
+  "comment": "",
+  "files": [
+   "01_reel.mp4"
+  ],
+  "cover": "01_cover.jpg"
+ },
+ {
+  "id": "02_Mon-14-Dec_0900_post",
+  "when": "2026-12-14T09:00:00+05:30",
+  "type": "post",
+  "ai_label": true,
+  "caption": "Information is everywhere. Knowing what matters is the advantage.\nWe're Hydra Intel, a private intelligence firm. We handle investigations, intelligence and field operations, and we'll tell you plainly what can be found.\nStart a case through the link in bio.\n\n#privateintelligence #investigations #duediligence",
+  "comment": "",
+  "files": [
+   "02_post.jpg"
+  ]
+ },
+ {
+  "id": "03_Tue-15-Dec_0900_carousel",
+  "when": "2026-12-15T09:00:00+05:30",
+  "type": "carousel",
+  "ai_label": true,
+  "caption": "When you need facts, not assumptions.\nSwipe for the 8 kinds of case we take, what you receive, and who asks us. Every report is written for the decision you have to make.\n\n#investigations #fraud #privateinvestigator",
+  "comment": "",
+  "files": [
+   "03_slide-1.jpg",
+   "03_slide-2.jpg",
+   "03_slide-3.jpg",
+   "03_slide-4.jpg",
+   "03_slide-5.jpg",
+   "03_slide-6.jpg"
+  ]
+ },
+ {
+  "id": "04_Wed-16-Dec_0900_reel",
+  "when": "2026-12-16T09:00:00+05:30",
+  "type": "reel",
+  "ai_label": true,
+  "caption": "A new person, a photo, a rumour: 3 things we check first.\nWho someone new really is. Whether the person in a photo is who they say. Where a rumour about you started. A small senior team handles it and reports to you alone.\nLink in bio.\n\n#privateclient #discretion #investigations",
+  "comment": "",
+  "files": [
+   "04_reel.mp4"
+  ],
+  "cover": "04_cover.jpg"
+ },
+ {
+  "id": "05_Thu-17-Dec_0900_carousel",
+  "when": "2026-12-17T09:00:00+05:30",
+  "type": "carousel",
+  "ai_label": true,
+  "caption": "Know before you commit.\nSearches only show part of the picture. Swipe for the 6 forms an assessment takes, the 4 questions it answers, and what we examine.\n\n#duediligence #investing #compliance",
+  "comment": "",
+  "files": [
+   "05_slide-1.jpg",
+   "05_slide-2.jpg",
+   "05_slide-3.jpg",
+   "05_slide-4.jpg",
+   "05_slide-5.jpg",
+   "05_slide-6.jpg"
+  ]
+ },
+ {
+  "id": "06_Fri-18-Dec_0900_reel",
+  "when": "2026-12-18T09:00:00+05:30",
+  "type": "reel",
+  "ai_label": true,
+  "caption": "A new supplier asks for a deposit. Wait.\nBefore you send a cent, check 3 things: whether the company is real and actually trading, who owns it and what else those same people own, and whether it exists on the ground or only on a website.\nIf you can't confirm one of them, don't pay yet. Stuck? Start a case through the link in bio. The first assessment is confidential, with no obligation.\n\n#supplierverification #duediligence #fraudprevention",
+  "comment": "Check 1 is the easiest. Find the company in the registry where it says it is registered. Can't find it? Don't pay until you know why.",
+  "files": [
+   "06_reel.mp4"
+  ],
+  "cover": "06_cover.jpg"
+ },
+ {
+  "id": "07_Sat-19-Dec_1130_post",
+  "when": "2026-12-19T11:30:00+05:30",
+  "type": "post",
+  "ai_label": true,
+  "caption": "Do you use secret police databases?\nNo. Hydra doesn't claim access to restricted police, government or intelligence databases. We work from lawful sources and human enquiry.\nLink in bio.\n\n#osint #intelligence #transparency",
+  "comment": "",
+  "files": [
+   "07_post.jpg"
+  ]
+ },
+ {
+  "id": "08_Sun-20-Dec_1130_reel",
+  "when": "2026-12-20T11:30:00+05:30",
+  "type": "reel",
+  "ai_label": true,
+  "caption": "Before you sign: 3 questions about the company.\nIs it registered and trading? Who really controls it? Does it exist on the ground?\nEach answer comes from records first, and from a visit when a record isn't enough. Find out before you commit.\nLink in bio.\n\n#duediligence #supplierverification #investing",
+  "comment": "",
+  "files": [
+   "08_reel.mp4"
+  ],
+  "cover": "08_cover.jpg"
+ },
+ {
+  "id": "09_Mon-21-Dec_0900_post",
+  "when": "2026-12-21T09:00:00+05:30",
+  "type": "post",
+  "ai_label": true,
+  "caption": "Every transaction on a public blockchain can be seen. Very few say who was involved or why the money moved.\nSend us one wallet address or transaction. That's enough for us to begin.\nLink in bio.\n\n#blockchain #cryptoinvestigation #digitalassets",
+  "comment": "",
+  "files": [
+   "09_post.jpg"
+  ]
+ },
+ {
+  "id": "10_Tue-22-Dec_0900_carousel",
+  "when": "2026-12-22T09:00:00+05:30",
+  "type": "carousel",
+  "ai_label": true,
+  "caption": "Who are you really dealing with?\nSwipe to see how we separate what is verified from what is only claimed. 4 areas we cover, 1 standard of evidence.\n\n#intelligence #osint #backgroundcheck",
+  "comment": "",
+  "files": [
+   "10_slide-1.jpg",
+   "10_slide-2.jpg",
+   "10_slide-3.jpg",
+   "10_slide-4.jpg",
+   "10_slide-5.jpg",
+   "10_slide-6.jpg"
+  ]
+ },
+ {
+  "id": "11_Wed-23-Dec_0900_post",
+  "when": "2026-12-23T09:00:00+05:30",
+  "type": "post",
+  "ai_label": true,
+  "caption": "Do I need to know exactly what I need?\nNo. A clear account of what happened is enough, and Hydra helps you see what can be established.\nStart a case through the link in bio.\n\n#startacase #investigations #advice",
+  "comment": "",
+  "files": [
+   "11_post.jpg"
+  ]
+ },
+ {
+  "id": "12_Thu-24-Dec_0900_carousel",
+  "when": "2026-12-24T09:00:00+05:30",
+  "type": "carousel",
+  "ai_label": true,
+  "caption": "Follow the blockchain. Find the connections.\nSoftware can show where money went. It's much weaker at saying who received it. Our analysts work on that part, where it can be established. Swipe for the 6 things we examine from one wallet address. Recovery can't be guaranteed.\n\n#blockchain #cryptotracing #cryptoscam",
+  "comment": "",
+  "files": [
+   "12_slide-1.jpg",
+   "12_slide-2.jpg",
+   "12_slide-3.jpg",
+   "12_slide-4.jpg",
+   "12_slide-5.jpg",
+   "12_slide-6.jpg"
+  ]
+ },
+ {
+  "id": "13_Fri-25-Dec_0900_reel",
+  "when": "2026-12-25T09:00:00+05:30",
+  "type": "reel",
+  "ai_label": true,
+  "caption": "Crypto stolen? 2 questions we work on from one wallet address: where did it go, and what can be done?\nWe follow the payment hop by hop to the exchange or service where it landed. Recovery can't be guaranteed. If there is no workable route, we say so before you spend more.\nStart a case through the link in bio.\n\n#cryptoscam #blockchain #cryptotracing",
+  "comment": "",
+  "files": [
+   "13_reel.mp4"
+  ],
+  "cover": "13_cover.jpg"
+ },
+ {
+  "id": "14_Sat-26-Dec_1130_post",
+  "when": "2026-12-26T11:30:00+05:30",
+  "type": "post",
+  "ai_label": true,
+  "caption": "A wallet emptied by a QR code.\nA private client lost a large sum from a crypto wallet. We traced the funds, and 67% were returned with help from the stablecoin issuer and local police. Recovery is never guaranteed.\nDetails changed where necessary to protect those involved.\nStart a case through the link in bio.\n\n#cryptoscam #walletdrain #casefile",
+  "comment": "",
+  "files": [
+   "14_post.jpg"
+  ]
+ },
+ {
+  "id": "15_Sun-27-Dec_1130_reel",
+  "when": "2026-12-27T11:30:00+05:30",
+  "type": "reel",
+  "ai_label": true,
+  "caption": "2 trucks of copper cathodes never arrived. Here is what we did.\nThe shipment was worth about 500,000 euros. Within 8 hours we had local agents along the route, and our evidence was later strong enough to file the insurance claim and bring in local police.\nDetails changed where necessary to protect those involved.\nStart a case through the link in bio.\n\n#casefile #investigations #cargotheft",
+  "comment": "",
+  "files": [
+   "15_reel.mp4"
+  ],
+  "cover": "15_cover.jpg"
+ }
+]
