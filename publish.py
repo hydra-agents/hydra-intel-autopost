@@ -60,7 +60,9 @@ def already_live(it):
     return any((m.get("caption") or "").startswith(head) for m in recent)
 
 def main():
-    if not DRY and not (TOKEN and BASE): sys.exit("IG_TOKEN and MEDIA_BASE must be set")
+    if not DRY and not TOKEN:
+        print("IG_TOKEN is not set yet (SETUP.md step 4). Nothing posted."); return
+    if not DRY and not BASE: sys.exit("MEDIA_BASE must be set")
     now = datetime.datetime.fromisoformat(os.environ["NOW"]) if os.environ.get("NOW") else datetime.datetime.now(UTC)
     items = json.load(open("schedule.json", encoding="utf-8"))
     posted = json.load(open("posted.json", encoding="utf-8"))
