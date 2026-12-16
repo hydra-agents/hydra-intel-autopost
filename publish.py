@@ -3,8 +3,9 @@ Env: IG_TOKEN (required unless DRY_RUN=1), MEDIA_BASE (public URL of the media f
      DRY_RUN=1 to print what would happen, NOW=ISO time to pretend it is another moment (testing)."""
 import os, sys, json, time, datetime, urllib.request, urllib.parse, urllib.error
 
-API = "https://graph.instagram.com/v27.0"
-TOKEN = os.environ.get("IG_TOKEN", "")
+API = "https://graph.facebook.com/v27.0"
+ME = "/17841415841090807"   # @hydraintel. The Unified login token only works on graph.facebook.com
+TOKEN = os.environ.get("IG_TOKEN", "").strip()
 BASE = os.environ.get("MEDIA_BASE", "")
 DRY = os.environ.get("DRY_RUN") == "1"
 LATE_HOURS = 6          # an item more than this late is skipped, never posted late
@@ -37,17 +38,17 @@ def publish(it):
     if it["type"] == "reel":
         p = dict(media_type="REELS", video_url=url(it["files"][0]), caption=it["caption"], share_to_feed="true", is_ai_generated=ai)
         if it.get("cover"): p["cover_url"] = url(it["cover"])
-        cid = call("POST", "/me/media", **p)["id"]
+        cid = call("POST", ME + "/media", **p)["id"]
     elif it["type"] == "post":
-        cid = call("POST", "/me/media", image_url=url(it["files"][0]), caption=it["caption"], is_ai_generated=ai)["id"]
+        cid = call("POST", ME + "/media", image_url=url(it["files"][0]), caption=it["caption"], is_ai_generated=ai)["id"]
     else:
         kids = []
         for f in it["files"]:
-            k = call("POST", "/me/media", image_url=url(f), is_carousel_item="true")["id"]
+            k = call("POST", ME + "/media", image_url=url(f), is_carousel_item="true")["id"]
             wait_ready(k); kids.append(k)
-        cid = call("POST", "/me/media", media_type="CAROUSEL", children=",".join(kids), caption=it["caption"], is_ai_generated=ai)["id"]
+        cid = call("POST", ME + "/media", media_type="CAROUSEL", children=",".join(kids), caption=it["caption"], is_ai_generated=ai)["id"]
     wait_ready(cid)
-    mid = call("POST", "/me/media_publish", creation_id=cid)["id"]
+    mid = call("POST", ME + "/media_publish", creation_id=cid)["id"]
     if it.get("comment"):
         try: call("POST", "/" + mid + "/comments", message=it["comment"])
         except Exception as e: print("   comment not added (add it by hand):", e)
@@ -56,7 +57,7 @@ def publish(it):
 def already_live(it):
     """Second safety net against double posting: is the same caption already on the account?"""
     head = it["caption"][:80]
-    recent = call("GET", "/me/media", fields="caption", limit=15).get("data", [])
+    recent = call("GET", ME + "/media", fields="caption", limit=15).get("data", [])
     return any((m.get("caption") or "").startswith(head) for m in recent)
 
 def main():
