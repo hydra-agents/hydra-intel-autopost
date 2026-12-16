@@ -1,16 +1,5 @@
 [
  {
-  "id": "test2_Wed-16-Dec_1620_post",
-  "when": "2026-12-16T16:15:00+05:30",
-  "type": "post",
-  "ai_label": false,
-  "caption": "Test post",
-  "comment": "",
-  "files": [
-   "test_cycle.jpg"
-  ]
- },
- {
   "id": "01_Thu-17-Dec_0900_reel",
   "when": "2026-12-17T09:00:00+05:30",
   "type": "reel",
