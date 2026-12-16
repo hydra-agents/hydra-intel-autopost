@@ -4,7 +4,7 @@
   "when": "2026-12-17T09:00:00+05:30",
   "type": "reel",
   "ai_label": true,
-  "caption": "4 ways we get you facts, not assumptions.\n\nDue diligence, crypto tracing, field operations and narrative control, in one place.\n\nWhen you need certainty before you act, start a case through the link in bio.\n\n#duediligence #riskmanagement #business",
+  "caption": "There are 4 ways we help you get facts before you act.\n\nDue diligence on a company. Tracing on a blockchain like Bitcoin or Ethereum. A site visit, when 20 glossy photos on a website still don't tell you whether there's a real building behind them. And a clear answer when a false story about you starts spreading. It's your call which.\n\nStart a case through the link in bio.\n\n#duediligence #riskmanagement #business",
   "comment": "",
   "files": [
    "01_reel.mp4"
@@ -16,7 +16,7 @@
   "when": "2026-12-18T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Information is everywhere. Knowing what matters is the advantage.\n\nWe're Hydra Intel. We help you find out what is true before you act on it, and we'll tell you plainly what can be found.\n\nStart a case through the link in bio.\n\n#riskintelligence #duediligence #business",
+  "caption": "We're Hydra Intel, and we check what's true before you act on it.\n\nA company profile takes 1 afternoon to fake. A website takes less. What's harder to fake is the registry entry, the owners and the building itself, so that's where we look. Then we'll tell you plainly what we found and what we didn't.\n\nStart a case through the link in bio.\n\n#riskintelligence #duediligence #business",
   "comment": "",
   "files": [
    "02_post.jpg"
@@ -27,12 +27,12 @@
   "when": "2026-12-19T11:30:00+05:30",
   "type": "carousel",
   "ai_label": true,
-  "caption": "Fraud, a missing person, an allegation inside your company. Where do you start?\n\nSwipe for the 8 kinds of question people bring to us and what you receive at the end. Every report is written for the decision you have to make.\n\n#fraudprevention #riskmanagement #business",
+  "caption": "Fraud at work usually starts as 1 small thing that doesn't fit.\n\nAn invoice from a supplier you've never met. A bank account that changed on a Friday. A manager who won't take leave. Swipe for the kinds of question companies bring to Hydra, and the 5 things you receive at the end.\n\n#fraudprevention #riskmanagement #business",
   "comment": "",
   "files": [
    "03_slide-1.jpg",
    "03_slide-2.jpg",
-   "03_slide-3.jpg",
+   "03_slide-3-v2.jpg",
    "03_slide-4.jpg",
    "03_slide-5.jpg",
    "03_slide-6.jpg"
@@ -43,19 +43,19 @@
   "when": "2026-12-20T11:30:00+05:30",
   "type": "reel",
   "ai_label": true,
-  "caption": "A new person, a photo, a rumour. 3 things we check first.\n\nWho someone new really is. Whether the person in a photo is who they say. Where a rumour about you started.\n\nA small senior team handles it and reports to you alone. Start a case through the link in bio.\n\n#backgroundcheck #privateclient #discretion",
+  "caption": "A new person, a photo, a rumour. Here are 3 things we check first.\n\nIs their story consistent? Is the profile photo borrowed from somebody else on Instagram or LinkedIn, under a different name and in a different country? Did the rumour come from 1 source? Our team at Hydra is small. You'll hear from us directly.\n\nStart a case through the link in bio.\n\n#backgroundcheck #privateclient #discretion",
   "comment": "",
   "files": [
-   "04_reel.mp4"
+   "04_reel-v2.mp4"
   ],
-  "cover": "04_cover.jpg"
+  "cover": "04_cover-v2.jpg"
  },
  {
   "id": "05_Mon-21-Dec_0900_carousel",
   "when": "2026-12-21T09:00:00+05:30",
   "type": "carousel",
   "ai_label": true,
-  "caption": "A company can look perfect online and still be the wrong partner.\n\nSwipe for the 6 forms a due diligence check can take, the 4 questions it answers and what we examine before you sign.\n\n#duediligence #backgroundcheck #business",
+  "caption": "A company can look perfect on Google and still be the wrong partner.\n\nSwipe for the 6 forms a due diligence check can take and the 4 questions it answers. It's short. We wrote it for the week before you sign, when changing your mind still costs you nothing more than an awkward phone call.\n\n#duediligence #backgroundcheck #business",
   "comment": "",
   "files": [
    "05_slide-1.jpg",
@@ -71,7 +71,7 @@
   "when": "2026-12-22T09:00:00+05:30",
   "type": "reel",
   "ai_label": true,
-  "caption": "A new supplier asks for a deposit. Wait.\n\nBefore you send a cent, check 3 things. Is the company real and trading? Who owns it, and what else do those people own? Does it exist on the ground, or only on a website?\n\nIf you can't confirm one of them, don't pay yet. Stuck? Start a case through the link in bio.\n\n#supplierverification #duediligence #fraudprevention",
+  "caption": "A new supplier wants a deposit? Wait. Check 3 things before you send it.\n\nIs it real and trading? Who owns it, and what else have those same people owned, closed and reopened under a new name in the last 10 years? Does it exist outside Alibaba? If you can't confirm 1 of them, don't pay yet.\n\nStart a case through the link in bio.\n\n#supplierverification #duediligence #fraudprevention",
   "comment": "Check 1 is the easiest. Find the company in the registry where it says it is registered. Can't find it? Don't pay until you know why.",
   "files": [
    "06_reel.mp4"
@@ -83,7 +83,7 @@
   "when": "2026-12-23T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Do you use secret police databases? No.\n\nWe don't claim access to restricted police, government or intelligence databases. Our open source intelligence work uses lawful sources and human enquiry.\n\nHave a question of your own? Start a case through the link in bio.\n\n#osint #riskintelligence #research",
+  "caption": "Do we use secret police databases? No. Not at Hydra, not ever.\n\nWe don't claim access to restricted records, and you should walk away from anyone who says they can pull a file from Interpol or the FBI for a fee. Our work uses 3 things: public records, licensed data and people we can ask. It's slower.\n\nStart a case through the link in bio.\n\n#osint #riskintelligence #research",
   "comment": "",
   "files": [
    "07_post.jpg"
@@ -94,7 +94,7 @@
   "when": "2026-12-24T09:00:00+05:30",
   "type": "reel",
   "ai_label": true,
-  "caption": "3 questions to ask about a company before you sign with it.\n\nIs it registered and trading? Who really controls it? Does it exist on the ground?\n\nCompany due diligence starts with records and ends with a visit when a record isn't enough. Start a case through the link in bio.\n\n#duediligence #companycheck #business",
+  "caption": "Before you sign with a company, ask these 3 questions about it.\n\nIs it registered? Who really controls it? Does it exist on the ground? A registry like Companies House will answer the first for you in 5 minutes, but for the last one it's sometimes necessary that we get in a car and go and look. You'll know either way.\n\nStart a case through the link in bio.\n\n#duediligence #companycheck #business",
   "comment": "",
   "files": [
    "08_reel.mp4"
@@ -106,10 +106,10 @@
   "when": "2026-12-25T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Every transaction on a public blockchain can be seen. Very few say who was involved.\n\nThat's the gap crypto tracing works on: who was on the other side, and why the money moved.\n\nOne wallet address or transaction is enough for us to begin. Start a case through the link in bio.\n\n#cryptotracing #blockchain #crypto",
+  "caption": "Anyone can see a Bitcoin payment. Almost nobody can see who received it.\n\nThat's the odd thing about a public blockchain. Every payment since 2009 is visible to you, on Bitcoin, on Ethereum, on Tron, and not 1 of them comes with a name attached. We work on the context around a payment. If anyone promises you your crypto back, don't believe them. Recovery cannot be guaranteed.\n\nStart a case through the link in bio.\n\n#cryptotracing #blockchain #crypto",
   "comment": "",
   "files": [
-   "09_post.jpg"
+   "09_post-v3.jpg"
   ]
  },
  {
@@ -117,12 +117,12 @@
   "when": "2026-12-26T11:30:00+05:30",
   "type": "carousel",
   "ai_label": true,
-  "caption": "Who are you really dealing with?\n\nSwipe to see the 4 areas a background and intelligence check covers, and how we keep what is verified apart from what is only claimed.\n\n#backgroundcheck #osint #riskintelligence",
+  "caption": "Who are you really dealing with? It's a fair question to ask first.\n\nSwipe to see the 4 areas a background check on a deal covers. You'll also see how we at Hydra mark every finding in 1 of 3 ways, so a rumour never reaches you dressed as a fact.\n\n#backgroundcheck #osint #riskintelligence",
   "comment": "",
   "files": [
    "10_slide-1.jpg",
    "10_slide-2.jpg",
-   "10_slide-3.jpg",
+   "10_slide-3-v2.jpg",
    "10_slide-4.jpg",
    "10_slide-5.jpg",
    "10_slide-6.jpg"
@@ -133,7 +133,7 @@
   "when": "2026-12-27T11:30:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Do I need to know exactly what I need before I ask for help?\n\nNo. A clear account of what happened is enough. We'll help you see what can realistically be established.\n\nStart a case through the link in bio.\n\n#duediligence #backgroundcheck #riskmanagement",
+  "caption": "Do you need the whole story before you ask Hydra for help? No.\n\nMost people arrive with half of one. A contract that feels wrong, a partner in London who stopped answering in March, 2 invoices for the same job that don't match and a bank in Cyprus nobody mentioned. That's enough. We'll work out the rest with you.\n\nStart a case through the link in bio.\n\n#duediligence #backgroundcheck #riskmanagement",
   "comment": "",
   "files": [
    "11_post.jpg"
@@ -144,7 +144,7 @@
   "when": "2026-12-28T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "A partner who did not add up.\n\nBefore a new venture, a client doubted a business partner's story. We checked his business history and affiliations. The concern was reasonable, and the client decided before signing, not after.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#duediligence #backgroundcheck #casefile",
+  "caption": "A client came to Hydra with a partner whose story didn't add up.\n\nThey were 1 signature away. So we checked his business history and his affiliations, graded every finding by how reliable it was, and set all of it against what he had told them about himself and his other interests. The doubt was reasonable. Our client decided before signing. That's case 3 of the 5 on our website.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#duediligence #backgroundcheck #casefile",
   "comment": "",
   "files": [
    "18_post-v2.jpg"
@@ -155,7 +155,7 @@
   "when": "2026-12-29T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "An investor, a supplier and a new hire need three different checks.\n\nOur due diligence comes in 6 forms: corporate, partner, individual, supplier, investment and enhanced. Each one is scoped to the decision you have to make.\n\nTell us what you're deciding. Start a case through the link in bio.\n\n#duediligence #investing #compliance",
+  "caption": "An investor, a supplier and a new hire need 3 very different checks.\n\nThat's why due diligence at Hydra comes in 6 forms: corporate, partner, individual, supplier, investment and enhanced. You don't need them all. Tell us the decision that's in front of you and we'll scope 1 check that actually fits it.\n\nStart a case through the link in bio.\n\n#duediligence #investing #compliance",
   "comment": "",
   "files": [
    "22_post.jpg"
@@ -166,7 +166,7 @@
   "when": "2026-12-30T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "A factory that was exactly what it claimed.\n\nBefore investing in a plant in Asia, a client asked us one question: does it exist and operate as described? We went and looked. It did, and the client invested with first hand proof.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#duediligence #factoryaudit #casefile",
+  "caption": "A factory in Asia that was exactly what it claimed to be.\n\nBefore investing, a client asked us 1 question: does it exist and operate as described? So we went and looked. It did. Not every case at Hydra ends with a scandal, and it's just as valuable to you when the answer is yes.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#duediligence #factoryaudit #casefile",
   "comment": "",
   "files": [
    "25_post.jpg"
@@ -177,7 +177,7 @@
   "when": "2026-12-31T09:00:00+05:30",
   "type": "reel",
   "ai_label": true,
-  "caption": "Two trucks of copper cathodes never arrived. Here is what we did.\n\nThe cargo was worth about 500,000 euros. Within 8 hours we had local agents along the route. Our evidence was later strong enough to file the insurance claim and bring in local police.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#cargotheft #supplychain #casefile",
+  "caption": "We were called when 2 trucks of copper cathodes never arrived.\n\nThe cargo was worth about 500,000 Euros. It's the kind of case where every hour matters, so within 8 hours we had local agents along the route. Why does that matter? Because our evidence was later strong enough for the client to file the insurance claim and bring in local police.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#cargotheft #supplychain #casefile",
   "comment": "",
   "files": [
    "15_reel.mp4"
@@ -189,7 +189,7 @@
   "when": "2027-01-01T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Before you appoint, sign or meet. Check first.\n\nA background check costs far less before the decision than after it. That goes for a new hire, a deal, a dispute or someone new in your private life.\n\nNew year, new commitments? Start a case through the link in bio.\n\n#backgroundcheck #duediligence #riskmanagement",
+  "caption": "It's 1 January, and the cheapest background check is the one you do first.\n\nBefore you appoint a director. Before you sign a lease. Before you wire money to a supplier in another country. A check now costs a fraction of what a dispute costs in June, and you won't have to explain it to anyone afterwards.\n\nStart a case through the link in bio.\n\n#backgroundcheck #duediligence #riskmanagement",
   "comment": "",
   "files": [
    "16_post.jpg"
@@ -200,12 +200,12 @@
   "when": "2027-01-02T11:30:00+05:30",
   "type": "carousel",
   "ai_label": true,
-  "caption": "The website says there's a warehouse. Is there?\n\nSwipe to see how our field operations team checks suppliers, stock and premises in person, step by step, from the briefing to the report.\n\n#supplierverification #sitevisit #fieldoperations",
+  "caption": "The website says there's a warehouse. On Google it even has a photo.\n\nSwipe to see how our field team checks suppliers, stock and premises in person. There are 5 steps from the briefing to the report, and you'll get photographs, notes and timestamps at the end of it.\n\n#supplierverification #sitevisit #fieldoperations",
   "comment": "",
   "files": [
    "17_slide-1.jpg",
    "17_slide-2.jpg",
-   "17_slide-3.jpg",
+   "17_slide-3-v2.jpg",
    "17_slide-4.jpg",
    "17_slide-5.jpg",
    "17_slide-6.jpg"
@@ -216,7 +216,7 @@
   "when": "2027-01-03T11:30:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "What actually happens after you contact us?\n\n7 steps: contact, assess, investigate, verify, analyse, report and, where you instruct us, act. Some steps take an afternoon. Others take months. The order doesn't change.\n\nStart a case through the link in bio.\n\n#riskintelligence #duediligence #business",
+  "caption": "What happens after you contact Hydra? There are 7 steps, always in order.\n\nWe read it. Then we assess, investigate, verify, analyse and report back to you, and only if you instruct us do we act on what was found. Some steps take an afternoon. Others take months, especially if the records you need sit in Cyprus, Panama or the BVI. You'll get a timeframe first.\n\nStart a case through the link in bio.\n\n#riskintelligence #duediligence #business",
   "comment": "",
   "files": [
    "19_post.jpg"
@@ -227,10 +227,10 @@
   "when": "2027-01-04T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Who is this person, and who owns this company?\n\nIdentity, sanctions and PEP screening, court records, directors and online reputation. All from lawful sources, checked before you decide.\n\nStart a case through the link in bio.\n\n#osint #backgroundcheck #compliance",
+  "caption": "There are 5 places to look before you pay a company you don't know.\n\nThe registry, such as Companies House in London. Court records. The sanctions list from OFAC in Washington. The list from the United Nations. And PEP screening, which tells you whether the person on the other side of your deal holds public office. It's all lawful.\n\nStart a case through the link in bio.\n\n#osint #backgroundcheck #compliance",
   "comment": "",
   "files": [
-   "20_post.jpg"
+   "20_post-v3.jpg"
   ]
  },
  {
@@ -238,7 +238,7 @@
   "when": "2027-01-05T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Someone told you it's true. Has anyone checked?\n\nEvery finding in our reports is marked one of three ways. Verified: confirmed by record or first hand. Reported: from a credible source. Unverified: not yet proven.\n\nYou always know which is which. Start a case through the link in bio.\n\n#evidence #duediligence #riskintelligence",
+  "caption": "Someone told you it's true. At Hydra, that counts as 1 source.\n\nEvery finding in our reports gets 1 of 3 labels. Verified. Reported by a credible source but not yet confirmed by a record or by anyone on our team in person. Or unverified. You'll always know which of the three you're looking at.\n\nStart a case through the link in bio.\n\n#evidence #duediligence #riskintelligence",
   "comment": "",
   "files": [
    "27_post.jpg"
@@ -249,7 +249,7 @@
   "when": "2027-01-06T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Law firms, family offices, investors, founders. They ask us for the same thing: certainty.\n\nWe work for private clients, companies, crypto and Web3 teams and compliance professionals. The question changes. The standard of evidence doesn't.\n\nStart a case through the link in bio.\n\n#lawfirm #familyoffice #riskintelligence",
+  "caption": "There's 1 sentence we'd expect from a founder in London or a family office in Singapore.\n\nI just want to know. The client changes, the country changes, and the number on the contract might have 4 zeros on it or it might have 8. Our standard doesn't move. You'll always know which findings are proven.\n\nStart a case through the link in bio.\n\n#lawfirm #familyoffice #riskintelligence",
   "comment": "",
   "files": [
    "23_post.jpg"
@@ -260,13 +260,13 @@
   "when": "2027-01-07T09:00:00+05:30",
   "type": "carousel",
   "ai_label": true,
-  "caption": "A false story about you usually builds for days before you hear of it.\n\nSwipe to see how reputation monitoring finds it early, and what we do to answer it with verified facts.\n\n#reputationmanagement #disinformation #crisismanagement",
+  "caption": "A false story about your company can build for days before you hear of it.\n\nIt starts small. 3 or 4 new accounts on X or Reddit, the same odd sentence copied between them, then one morning a journalist from Reuters is on the phone and you've got 1 hour to answer. Swipe to see how we catch it sooner.\n\n#reputationmanagement #disinformation #crisismanagement",
   "comment": "",
   "files": [
    "24_slide-1.jpg",
    "24_slide-2.jpg",
-   "24_slide-3.jpg",
-   "24_slide-4.jpg",
+   "24_slide-3-v2.jpg",
+   "24_slide-4-v2.jpg",
    "24_slide-5.jpg",
    "24_slide-6.jpg"
   ]
@@ -276,7 +276,7 @@
   "when": "2027-01-08T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Fraud, internal theft, a partner whose story keeps changing. It is hard to know where to begin.\n\nTell us what happened. We'll tell you plainly what can realistically be established, and what can't.\n\nStart a case through the link in bio.\n\n#fraudprevention #riskmanagement #duediligence",
+  "caption": "Fraud, internal theft, a partner whose story keeps changing. Where do you start?\n\nStart with what you have. 3 emails from Outlook, 1 contract and the date in March when something first felt off will take you much further than a theory. Don't confront anyone yet. Tell us what happened and we'll tell you what can be established.\n\nStart a case through the link in bio.\n\n#fraudprevention #riskmanagement #duediligence",
   "comment": "",
   "files": [
    "26_post-v2.jpg"
@@ -287,7 +287,7 @@
   "when": "2027-01-09T11:30:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Is an enquiry confidential?\n\nYes. What you tell us stays with the team working on it.\n\nStart a case through the link in bio.\n\n#confidential #discretion #duediligence",
+  "caption": "Is an enquiry with Hydra confidential? Yes, from your first message.\n\nWhat you tell us stays with the team working on it. We don't publish client names, we don't use your case on Instagram or LinkedIn without written consent, and the 5 case stories on our website are anonymised so nobody can be identified. Ask us first.\n\nStart a case through the link in bio.\n\n#confidential #discretion #duediligence",
   "comment": "",
   "files": [
    "28_post-v2.jpg"
@@ -298,10 +298,10 @@
   "when": "2027-01-10T11:30:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Some problems shouldn't pass through five departments.\n\nOur private client team is small and senior, with one point of contact. Personal, family and reputation matters, reported to you alone.\n\nStart a case through the link in bio.\n\n#privateclient #familyoffice #discretion",
+  "caption": "Some problems shouldn't pass through 5 departments before anyone helps you.\n\nOur private client team at Hydra is small and senior. You get 1 point of contact. Personal, family and reputation matters stay with the same few people from start to finish, so you'll never explain it twice.\n\nStart a case through the link in bio.\n\n#privateclient #familyoffice #discretion",
   "comment": "",
   "files": [
-   "29_post.jpg"
+   "29_post-v3.jpg"
   ]
  },
  {
@@ -309,7 +309,7 @@
   "when": "2027-01-11T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "The supplier sent photos of the stock. Photos are easy.\n\nOur field team visits sites, counts inventory and makes test purchases. When the answer isn't online, we go and get it.\n\nStart a case through the link in bio.\n\n#fieldoperations #supplierverification #supplychain",
+  "caption": "Your supplier sent photos of the stock. It takes 10 seconds to fake that.\n\nA photo on Alibaba proves that somebody, at some point, in some warehouse in some country, stood near 40 boxes. It isn't evidence. Our field team visits, counts the inventory and makes a test purchase. We'll go and get the answer for you.\n\nStart a case through the link in bio.\n\n#fieldoperations #supplierverification #supplychain",
   "comment": "",
   "files": [
    "30_post.jpg"
@@ -320,15 +320,15 @@
   "when": "2027-01-12T09:00:00+05:30",
   "type": "carousel",
   "ai_label": true,
-  "caption": "The profile photo looks real. Is it theirs?\n\nSwipe to see how reverse image search and facial recognition help with fake profiles and romance scams, and why an analyst checks every match before it counts.\n\nSearches are made only for a legitimate purpose, within the law.\n\n#romancescam #fakeprofile #identityverification",
+  "caption": "A great profile photo proves nothing. Scammers on Instagram borrow them daily.\n\nSwipe for 6 checks you can do yourself in a few minutes, starting with a reverse image search on Google. If money is involved and you're still unsure, we can help. Our checks are made only for a legitimate purpose, within the law.\n\n#romancescam #fakeprofile #onlinesafety",
   "comment": "",
   "files": [
-   "31_slide-1.jpg",
-   "31_slide-2.jpg",
-   "31_slide-3.jpg",
-   "31_slide-4.jpg",
-   "31_slide-5.jpg",
-   "31_slide-6.jpg"
+   "31_slide-1-v2.jpg",
+   "31_slide-2-v2.jpg",
+   "31_slide-3-v2.jpg",
+   "31_slide-4-v2.jpg",
+   "31_slide-5-v2.jpg",
+   "31_slide-6-v2.jpg"
   ]
  },
  {
@@ -336,7 +336,7 @@
   "when": "2027-01-13T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "A financial firm with nothing behind it.\n\nIt had a polished website and press articles. Before placing funds, a client asked us to look closer, down to who answered its phones. It was a front, and the client did not invest.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#fraudprevention #duediligence #casefile",
+  "caption": "A client asked Hydra to look at a firm with a perfect website.\n\nIt had press articles too. We checked the registry, its agents, its published accounts and, on the ground, who actually answered its phones and from where they were answering. It was a front. Our client didn't invest. That's case 5 of the 5 on our website.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#fraudprevention #duediligence #casefile",
   "comment": "",
   "files": [
    "32_post.jpg"
@@ -347,7 +347,7 @@
   "when": "2027-01-14T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "The two questions we are asked more than any other.\n\nIs this supplier or company what it claims to be? And where did this crypto payment go?\n\nIf either one is yours, start a case through the link in bio.\n\n#supplierverification #cryptotracing #duediligence",
+  "caption": "There are 2 questions we're asked at Hydra more than any other.\n\nIs this supplier what it claims to be? And where did this USDT payment go? The first needs records and usually a visit. The second needs tracing across Tron or Ethereum, and you should know on day 1, before you spend anything with us, that recovery cannot be guaranteed. We'll say so.\n\nStart a case through the link in bio.\n\n#supplierverification #cryptotracing #duediligence",
   "comment": "",
   "files": [
    "33_post.jpg"
@@ -358,7 +358,7 @@
   "when": "2027-01-15T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "A company's records say one thing. The building might say another.\n\nSite and property visits, supplier checks and meetings on your behalf, recorded with photographs, notes and timestamps where the law permits.\n\nStart a case through the link in bio.\n\n#sitevisit #supplierverification #fieldoperations",
+  "caption": "A company's records say 40 staff. The car park might say 4.\n\nThat's why we go. Site visits, property visits, supplier checks whether the address is in Turkey or China, and meetings on your behalf, with photographs, notes and timestamps where the law permits. You'll see what we saw. You don't have to take our word for it.\n\nStart a case through the link in bio.\n\n#sitevisit #supplierverification #fieldoperations",
   "comment": "",
   "files": [
    "34_post.jpg"
@@ -369,7 +369,7 @@
   "when": "2027-01-16T11:30:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Do you take every case?\n\nNo. Every enquiry gets an honest view of what can realistically be established, before any work begins. If we can't help, we'll say so.\n\nStart a case through the link in bio.\n\n#riskintelligence #duediligence #riskmanagement",
+  "caption": "Do we take every case? No, and you should worry about anyone who does.\n\nEvery enquiry to Hydra gets 1 honest answer first, before any work begins: what can realistically be established in 2 weeks, in 2 months or not at all. If it shouldn't be done, we'll say so. You won't get a bill for hoping.\n\nStart a case through the link in bio.\n\n#riskintelligence #duediligence #riskmanagement",
   "comment": "",
   "files": [
    "35_post.jpg"
@@ -380,7 +380,7 @@
   "when": "2027-01-17T11:30:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "By the time a damaging story reaches the news, it has often been building for days.\n\nOur HYDRA Swarm monitoring follows public channels, groups and news across platforms, so you can see it early and decide how to answer.\n\nStart a case through the link in bio.\n\n#reputationmanagement #crisismanagement #mediamonitoring",
+  "caption": "A damaging story has often been building for days before it makes the news.\n\nFirst X. Then Reddit, then a run of 1 star reviews on Google, and then at 6 on a Friday evening it lands in your inbox from a journalist who wants a reply tonight. Our HYDRA Swarm monitoring follows public pages and news. You'll see it early.\n\nStart a case through the link in bio.\n\n#reputationmanagement #crisismanagement #mediamonitoring",
   "comment": "",
   "files": [
    "36_post.jpg"
@@ -391,7 +391,7 @@
   "when": "2027-01-18T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "How we work, in three words: judgement, evidence, discretion.\n\nWe prefer evidence to assumption, we stay within the law, and we tell you plainly when something can't be done.\n\nStart a case through the link in bio.\n\n#riskintelligence #duediligence #business",
+  "caption": "How we work at Hydra fits in 3 words: judgement, evidence, discretion.\n\nJudgement, because no 2 cases are alike. Evidence, because an opinion won't help you when you're standing in front of a board in London or a judge who wants to know how you know. Discretion, because it's your business. We stay within the law.\n\nStart a case through the link in bio.\n\n#riskintelligence #duediligence #business",
   "comment": "",
   "files": [
    "37_post.jpg"
@@ -402,14 +402,14 @@
   "when": "2027-01-19T09:00:00+05:30",
   "type": "carousel",
   "ai_label": true,
-  "caption": "Some matters you don't want to explain to more than one person.\n\nSwipe for the 8 private client services we offer, and the 5 moments that usually bring people to us. One senior team, reporting to you alone.\n\n#privateclient #familyoffice #discretion",
+  "caption": "Some matters you don't want to explain to more than 1 person.\n\nSwipe for the 6 private client services at Hydra, and the 5 moments that usually bring people to us. You'll deal with one senior team from the first call to the last page of the report.\n\n#privateclient #familyoffice #discretion",
   "comment": "",
   "files": [
    "38_slide-1.jpg",
    "38_slide-2.jpg",
-   "38_slide-3.jpg",
+   "38_slide-3-v2.jpg",
    "38_slide-4.jpg",
-   "38_slide-5.jpg",
+   "38_slide-5-v2.jpg",
    "38_slide-6.jpg"
   ]
  },
@@ -418,7 +418,7 @@
   "when": "2027-01-20T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Two trucks of copper cathodes, gone.\n\nThe GPS trackers had stopped reporting. We reviewed the companies in the deal and found the logistics firm had changed shareholders shortly before the contract was signed. That is where the work began.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#cargotheft #supplychain #casefile",
+  "caption": "Both trucks were carrying copper cathodes, and both went silent.\n\nThe GPS trackers had stopped reporting. So we at Hydra read the paperwork instead, and found the logistics firm had changed shareholders shortly before the contract was signed. That's where the work began. It's case 1 of the 5 on our website.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#cargotheft #supplychain #casefile",
   "comment": "",
   "files": [
    "39_post.jpg"
@@ -429,7 +429,7 @@
   "when": "2027-01-21T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Where did the money in this wallet come from?\n\nSend us one address. We trace the payments, look at who it is connected to and grade the risk before you accept or send funds. Recovery cannot be guaranteed.\n\nStart a case through the link in bio.\n\n#cryptotracing #aml #blockchain",
+  "caption": "A new buyer wants to pay you in USDT. Do you know where it came from?\n\nCheck first. Money can look clean and still be 2 steps from a wallet on the OFAC list, and if you accept it then your account at Binance, Coinbase or Kraken can be frozen while somebody in Compliance asks questions. It's a risk check. Recovery cannot be guaranteed once funds are gone.\n\nStart a case through the link in bio.\n\n#cryptotracing #aml #blockchain",
   "comment": "",
   "files": [
    "40_post.jpg"
@@ -440,10 +440,10 @@
   "when": "2027-01-22T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Is that profile photo stolen from someone else?\n\nImpersonated executives, fake profiles, AI generated faces. Every match is reviewed by an analyst, and searches are made only for a legitimate purpose, within the law.\n\nStart a case through the link in bio.\n\n#identityverification #fakeprofile #impersonation",
+  "caption": "Is that profile photo stolen from someone else? It takes 2 minutes to look.\n\nPut it into Google Lens. If the same picture turns up under 3 different names, don't send money and don't send documents. Report the account to Instagram. If it's targeting your company or your executives, we'll help, for a legitimate purpose and within the law.\n\nStart a case through the link in bio.\n\n#onlinesafety #fakeprofile #impersonation",
   "comment": "",
   "files": [
-   "41_post-v2.jpg"
+   "41_post-v3.jpg"
   ]
  },
  {
@@ -451,10 +451,10 @@
   "when": "2027-01-23T11:30:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Someone is telling a false story about your company. What do you do on day one?\n\nFirst find out whether it is coordinated and, where it can be established, who is behind it. Then answer with verified facts, platform reports and your lawyers.\n\nStart a case through the link in bio.\n\n#crisismanagement #disinformation #reputationmanagement",
+  "caption": "Someone is telling a false story about your company. What do you do on day 1?\n\nDon't reply in anger. Screenshot everything, with dates. Write down the 3 claims that are false and the proof for each. Report what breaks the rules on Instagram or X, call your lawyer, and then let us help you answer with verified facts.\n\nStart a case through the link in bio.\n\n#crisismanagement #disinformation #reputationmanagement",
   "comment": "",
   "files": [
-   "42_post.jpg"
+   "42_post-v3.jpg"
   ]
  },
  {
@@ -462,7 +462,7 @@
   "when": "2027-01-24T11:30:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Know before you commit.\nBefore you buy, pay or sign, check 2 things: the company, and the people behind it. A few questions now can prevent a costly mistake.\nTell us about your decision through the link in bio.\n\n#duediligence #riskmanagement #business",
+  "caption": "Before you buy, pay or sign, check 2 things.\n\nThe company. And the people behind it, because a registry like Companies House will tell you who the directors are in about 5 minutes but it won't tell you whether they've done this before. That's the part we'll help you with.\n\nStart a case through the link in bio.\n\n#duediligence #riskmanagement #business",
   "comment": "",
   "files": [
    "43_post.jpg"
@@ -473,7 +473,7 @@
   "when": "2027-01-25T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "Tell us what is happening.\n\nYou don't need documents ready or the right words. A senior member of the team reads every enquiry personally, and we usually reply within 1 business day.\n\nStart a case through the link in bio.\n\n#riskintelligence #duediligence #business",
+  "caption": "You don't need documents ready or the right words to contact Hydra.\n\nWrite 3 lines. A senior member of the team reads every enquiry personally, whether it comes from a law firm in London or from someone at home who just feels that something is wrong, and we usually reply within 1 business day. That's it.\n\nStart a case through the link in bio.\n\n#riskintelligence #duediligence #business",
   "comment": "",
   "files": [
    "44_post.jpg"
