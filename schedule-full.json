@@ -140,42 +140,36 @@
   ]
  },
  {
-  "id": "12_Mon-28-Dec_0900_carousel",
+  "id": "18_Mon-28-Dec_0900_post",
   "when": "2026-12-28T09:00:00+05:30",
-  "type": "carousel",
+  "type": "post",
   "ai_label": true,
-  "caption": "Your crypto went to a wallet you don't recognise. What can be traced from there?\n\nSwipe for the 6 things we examine from one wallet address. Software can show where money went. Our analysts work on who received it, where that can be established.\n\nRecovery cannot be guaranteed.\n\n#cryptotracing #cryptoscam #blockchain",
+  "caption": "A partner who did not add up.\n\nBefore a new venture, a client doubted a business partner's story. We checked his history, whereabouts and affiliations. The concern was reasonable, and the client decided before signing, not after.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#duediligence #backgroundcheck #casefile",
   "comment": "",
   "files": [
-   "12_slide-1.jpg",
-   "12_slide-2.jpg",
-   "12_slide-3.jpg",
-   "12_slide-4.jpg",
-   "12_slide-5.jpg",
-   "12_slide-6.jpg"
+   "18_post.jpg"
   ]
  },
  {
-  "id": "13_Tue-29-Dec_0900_reel",
+  "id": "22_Tue-29-Dec_0900_post",
   "when": "2026-12-29T09:00:00+05:30",
-  "type": "reel",
+  "type": "post",
   "ai_label": true,
-  "caption": "Crypto stolen? Two questions come first: where did it go, and what can be done?\n\nWe follow the payment hop by hop to the exchange or service where it landed. Recovery cannot be guaranteed. If there is no workable route, we say so before you spend more.\n\nStart a case through the link in bio.\n\n#cryptoscam #cryptotracing #blockchain",
+  "caption": "An investor, a supplier and a new hire need three different checks.\n\nOur due diligence comes in 6 forms: corporate, partner, individual, supplier, investment and enhanced. Each one is scoped to the decision you have to make.\n\nTell us what you're deciding. Start a case through the link in bio.\n\n#duediligence #investing #compliance",
   "comment": "",
   "files": [
-   "13_reel.mp4"
-  ],
-  "cover": "13_cover.jpg"
+   "22_post.jpg"
+  ]
  },
  {
-  "id": "14_Wed-30-Dec_0900_post",
+  "id": "25_Wed-30-Dec_0900_post",
   "when": "2026-12-30T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
-  "caption": "A wallet emptied by a QR code.\n\nA private client lost a large sum in crypto. We traced the funds, and 67% were returned with help from the stablecoin issuer and local police. Recovery cannot be guaranteed.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#cryptoscam #walletdrainer #cryptotracing",
+  "caption": "A factory that was exactly what it claimed.\n\nBefore investing in a plant in Asia, a client asked us one question: does it exist and operate as described? We went and looked. It did, and the client invested with first hand proof.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#duediligence #factoryaudit #casefile",
   "comment": "",
   "files": [
-   "14_post.jpg"
+   "25_post.jpg"
   ]
  },
  {
@@ -218,19 +212,8 @@
   ]
  },
  {
-  "id": "18_Sun-03-Jan_1130_post",
+  "id": "19_Sun-03-Jan_1130_post",
   "when": "2027-01-03T11:30:00+05:30",
-  "type": "post",
-  "ai_label": true,
-  "caption": "A partner who did not add up.\n\nBefore a new venture, a client doubted a business partner's story. We checked his history, whereabouts and affiliations. The concern was reasonable, and the client decided before signing, not after.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#duediligence #backgroundcheck #casefile",
-  "comment": "",
-  "files": [
-   "18_post.jpg"
-  ]
- },
- {
-  "id": "19_Mon-04-Jan_0900_post",
-  "when": "2027-01-04T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "What actually happens after you contact us?\n\n7 steps: contact, assess, investigate, verify, analyse, report and, where you instruct us, act. Some steps take an afternoon. Others take months. The order doesn't change.\n\nStart a case through the link in bio.\n\n#riskintelligence #duediligence #business",
@@ -240,8 +223,8 @@
   ]
  },
  {
-  "id": "20_Tue-05-Jan_0900_post",
-  "when": "2027-01-05T09:00:00+05:30",
+  "id": "20_Mon-04-Jan_0900_post",
+  "when": "2027-01-04T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "Who is this person, and who owns this company?\n\nIdentity, sanctions and PEP screening, court records, directors and online reputation. All from lawful sources, checked before you decide.\n\nStart a case through the link in bio.\n\n#osint #backgroundcheck #compliance",
@@ -251,30 +234,19 @@
   ]
  },
  {
-  "id": "21_Wed-06-Jan_0900_post",
+  "id": "27_Tue-05-Jan_0900_post",
+  "when": "2027-01-05T09:00:00+05:30",
+  "type": "post",
+  "ai_label": true,
+  "caption": "Someone told you it's true. Has anyone checked?\n\nEvery finding in our reports is marked one of three ways. Verified: confirmed by record or first hand. Reported: from a credible source. Unverified: not yet proven.\n\nYou always know which is which. Start a case through the link in bio.\n\n#evidence #duediligence #riskintelligence",
+  "comment": "",
+  "files": [
+   "27_post.jpg"
+  ]
+ },
+ {
+  "id": "23_Wed-06-Jan_0900_post",
   "when": "2027-01-06T09:00:00+05:30",
-  "type": "post",
-  "ai_label": true,
-  "caption": "Can you recover stolen crypto?\n\nSometimes there is a route and sometimes there isn't. We trace where the assets went and look for realistic ways to act. If there is no workable route, we say so before you spend more.\n\nRecovery cannot be guaranteed. Start a case through the link in bio.\n\n#cryptorecovery #cryptoscam #cryptotracing",
-  "comment": "",
-  "files": [
-   "21_post.jpg"
-  ]
- },
- {
-  "id": "22_Thu-07-Jan_0900_post",
-  "when": "2027-01-07T09:00:00+05:30",
-  "type": "post",
-  "ai_label": true,
-  "caption": "An investor, a supplier and a new hire need three different checks.\n\nOur due diligence comes in 6 forms: corporate, partner, individual, supplier, investment and enhanced. Each one is scoped to the decision you have to make.\n\nTell us what you're deciding. Start a case through the link in bio.\n\n#duediligence #investing #compliance",
-  "comment": "",
-  "files": [
-   "22_post.jpg"
-  ]
- },
- {
-  "id": "23_Fri-08-Jan_0900_post",
-  "when": "2027-01-08T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "Law firms, family offices, investors, founders. They ask us for the same thing: certainty.\n\nWe work for private clients, companies, crypto and Web3 teams and compliance professionals. The question changes. The standard of evidence doesn't.\n\nStart a case through the link in bio.\n\n#lawfirm #familyoffice #riskintelligence",
@@ -284,8 +256,8 @@
   ]
  },
  {
-  "id": "24_Sat-09-Jan_1130_carousel",
-  "when": "2027-01-09T11:30:00+05:30",
+  "id": "24_Thu-07-Jan_0900_carousel",
+  "when": "2027-01-07T09:00:00+05:30",
   "type": "carousel",
   "ai_label": true,
   "caption": "A false story about you usually builds for days before you hear of it.\n\nSwipe to see how reputation monitoring finds it early, and what we do to answer it with verified facts.\n\n#reputationmanagement #disinformation #crisismanagement",
@@ -300,19 +272,8 @@
   ]
  },
  {
-  "id": "25_Sun-10-Jan_1130_post",
-  "when": "2027-01-10T11:30:00+05:30",
-  "type": "post",
-  "ai_label": true,
-  "caption": "A factory that was exactly what it claimed.\n\nBefore investing in a plant in Asia, a client asked us one question: does it exist and operate as described? We went and looked. It did, and the client invested with first hand proof.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#duediligence #factoryaudit #casefile",
-  "comment": "",
-  "files": [
-   "25_post.jpg"
-  ]
- },
- {
-  "id": "26_Mon-11-Jan_0900_post",
-  "when": "2027-01-11T09:00:00+05:30",
+  "id": "26_Fri-08-Jan_0900_post",
+  "when": "2027-01-08T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "Fraud, internal theft, a person who has gone quiet. It is hard to know where to begin.\n\nTell us what happened. We'll tell you plainly what can realistically be established, and what can't.\n\nStart a case through the link in bio.\n\n#fraudprevention #riskmanagement #duediligence",
@@ -322,19 +283,8 @@
   ]
  },
  {
-  "id": "27_Tue-12-Jan_0900_post",
-  "when": "2027-01-12T09:00:00+05:30",
-  "type": "post",
-  "ai_label": true,
-  "caption": "Someone told you it's true. Has anyone checked?\n\nEvery finding in our reports is marked one of three ways. Verified: confirmed by record or first hand. Reported: from a credible source. Unverified: not yet proven.\n\nYou always know which is which. Start a case through the link in bio.\n\n#evidence #duediligence #riskintelligence",
-  "comment": "",
-  "files": [
-   "27_post.jpg"
-  ]
- },
- {
-  "id": "28_Wed-13-Jan_0900_post",
-  "when": "2027-01-13T09:00:00+05:30",
+  "id": "28_Sat-09-Jan_1130_post",
+  "when": "2027-01-09T11:30:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "Will the other person know you asked?\n\nUsually not. Much of the work comes from public, licensed and lawfully obtained sources. Where a visit or direct contact is needed, it is done lawfully.\n\nStart a case through the link in bio.\n\n#confidential #discretion #duediligence",
@@ -344,8 +294,8 @@
   ]
  },
  {
-  "id": "29_Thu-14-Jan_0900_post",
-  "when": "2027-01-14T09:00:00+05:30",
+  "id": "29_Sun-10-Jan_1130_post",
+  "when": "2027-01-10T11:30:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "Some problems shouldn't pass through five departments.\n\nOur private client team is small and senior, with one point of contact. Personal, family and reputation matters, reported to you alone.\n\nStart a case through the link in bio.\n\n#privateclient #familyoffice #discretion",
@@ -355,8 +305,8 @@
   ]
  },
  {
-  "id": "30_Fri-15-Jan_0900_post",
-  "when": "2027-01-15T09:00:00+05:30",
+  "id": "30_Mon-11-Jan_0900_post",
+  "when": "2027-01-11T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "The supplier sent photos of the stock. Photos are easy.\n\nOur field team visits sites, counts inventory and makes test purchases. When the answer isn't online, we go and get it.\n\nStart a case through the link in bio.\n\n#fieldoperations #supplierverification #supplychain",
@@ -366,8 +316,8 @@
   ]
  },
  {
-  "id": "31_Sat-16-Jan_1130_carousel",
-  "when": "2027-01-16T11:30:00+05:30",
+  "id": "31_Tue-12-Jan_0900_carousel",
+  "when": "2027-01-12T09:00:00+05:30",
   "type": "carousel",
   "ai_label": true,
   "caption": "The profile photo looks real. Is it theirs?\n\nSwipe to see how reverse image search and facial recognition help with fake profiles and romance scams, and why an analyst checks every match before it counts.\n\nSearches are made only for a legitimate purpose, within the law.\n\n#romancescam #fakeprofile #identityverification",
@@ -382,8 +332,8 @@
   ]
  },
  {
-  "id": "32_Sun-17-Jan_1130_post",
-  "when": "2027-01-17T11:30:00+05:30",
+  "id": "32_Wed-13-Jan_0900_post",
+  "when": "2027-01-13T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "A financial firm with nothing behind it.\n\nIt had a polished website and press articles. Before placing funds, a client asked us to look closer, down to who answered its phones. It was a front, and the client did not invest.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#fraudprevention #duediligence #casefile",
@@ -393,8 +343,8 @@
   ]
  },
  {
-  "id": "33_Mon-18-Jan_0900_post",
-  "when": "2027-01-18T09:00:00+05:30",
+  "id": "33_Thu-14-Jan_0900_post",
+  "when": "2027-01-14T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "The two questions we are asked more than any other.\n\nIs this supplier or company what it claims to be? And where did this crypto payment go?\n\nIf either one is yours, start a case through the link in bio.\n\n#supplierverification #cryptotracing #duediligence",
@@ -404,8 +354,8 @@
   ]
  },
  {
-  "id": "34_Tue-19-Jan_0900_post",
-  "when": "2027-01-19T09:00:00+05:30",
+  "id": "34_Fri-15-Jan_0900_post",
+  "when": "2027-01-15T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "A company's records say one thing. The building might say another.\n\nSite and property visits, supplier checks and meetings on your behalf, recorded with photographs, notes and timestamps where the law permits.\n\nStart a case through the link in bio.\n\n#sitevisit #supplierverification #fieldoperations",
@@ -415,8 +365,8 @@
   ]
  },
  {
-  "id": "35_Wed-20-Jan_0900_post",
-  "when": "2027-01-20T09:00:00+05:30",
+  "id": "35_Sat-16-Jan_1130_post",
+  "when": "2027-01-16T11:30:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "Do you take every case?\n\nNo. Every enquiry gets an honest view of what can realistically be established, before any work begins. If we can't help, we'll say so.\n\nStart a case through the link in bio.\n\n#riskintelligence #duediligence #riskmanagement",
@@ -426,8 +376,8 @@
   ]
  },
  {
-  "id": "36_Thu-21-Jan_0900_post",
-  "when": "2027-01-21T09:00:00+05:30",
+  "id": "36_Sun-17-Jan_1130_post",
+  "when": "2027-01-17T11:30:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "By the time a damaging story reaches the news, it has often been building for days.\n\nOur HYDRA Swarm monitoring follows public channels, groups and news across platforms, so you can see it early and decide how to answer.\n\nStart a case through the link in bio.\n\n#reputationmanagement #crisismanagement #mediamonitoring",
@@ -437,8 +387,8 @@
   ]
  },
  {
-  "id": "37_Fri-22-Jan_0900_post",
-  "when": "2027-01-22T09:00:00+05:30",
+  "id": "37_Mon-18-Jan_0900_post",
+  "when": "2027-01-18T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "How we work, in three words: judgement, evidence, discretion.\n\nWe prefer evidence to assumption, we stay within the law, and we tell you plainly when something can't be done.\n\nStart a case through the link in bio.\n\n#riskintelligence #duediligence #business",
@@ -448,8 +398,8 @@
   ]
  },
  {
-  "id": "38_Sat-23-Jan_1130_carousel",
-  "when": "2027-01-23T11:30:00+05:30",
+  "id": "38_Tue-19-Jan_0900_carousel",
+  "when": "2027-01-19T09:00:00+05:30",
   "type": "carousel",
   "ai_label": true,
   "caption": "Some matters you don't want to explain to more than one person.\n\nSwipe for the 8 private client services we offer, and the 5 moments that usually bring people to us. One senior team, reporting to you alone.\n\n#privateclient #familyoffice #discretion",
@@ -464,8 +414,8 @@
   ]
  },
  {
-  "id": "39_Sun-24-Jan_1130_post",
-  "when": "2027-01-24T11:30:00+05:30",
+  "id": "39_Wed-20-Jan_0900_post",
+  "when": "2027-01-20T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "Two trucks of copper cathodes, gone.\n\nThe GPS trackers had stopped reporting. We reviewed the companies in the deal and found the logistics firm had changed shareholders shortly before the contract was signed. That is where the work began.\n\nDetails changed where necessary to protect those involved. Start a case through the link in bio.\n\n#cargotheft #supplychain #casefile",
@@ -475,8 +425,8 @@
   ]
  },
  {
-  "id": "40_Mon-25-Jan_0900_post",
-  "when": "2027-01-25T09:00:00+05:30",
+  "id": "40_Thu-21-Jan_0900_post",
+  "when": "2027-01-21T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "Where did the money in this wallet come from?\n\nSend us one address. We trace the payments, look at who it is connected to and grade the risk before you accept or send funds. Recovery cannot be guaranteed.\n\nStart a case through the link in bio.\n\n#cryptotracing #aml #blockchain",
@@ -486,8 +436,8 @@
   ]
  },
  {
-  "id": "41_Tue-26-Jan_0900_post",
-  "when": "2027-01-26T09:00:00+05:30",
+  "id": "41_Fri-22-Jan_0900_post",
+  "when": "2027-01-22T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "One photograph can tell you where else a face has appeared.\n\nImpersonated executives, fake profiles, AI generated faces. Every match is reviewed by an analyst, and searches are made only for a legitimate purpose, within the law.\n\nStart a case through the link in bio.\n\n#identityverification #fakeprofile #impersonation",
@@ -497,8 +447,8 @@
   ]
  },
  {
-  "id": "42_Wed-27-Jan_0900_post",
-  "when": "2027-01-27T09:00:00+05:30",
+  "id": "42_Sat-23-Jan_1130_post",
+  "when": "2027-01-23T11:30:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "Someone is telling a false story about your company. What do you do on day one?\n\nFirst find out whether it is coordinated and, where it can be established, who is behind it. Then answer with verified facts, platform reports and your lawyers.\n\nStart a case through the link in bio.\n\n#crisismanagement #disinformation #reputationmanagement",
@@ -508,8 +458,8 @@
   ]
  },
  {
-  "id": "43_Thu-28-Jan_0900_post",
-  "when": "2027-01-28T09:00:00+05:30",
+  "id": "43_Sun-24-Jan_1130_post",
+  "when": "2027-01-24T11:30:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "Know before you commit.\nBefore you buy, pay or sign, check 2 things: the company, and the people behind it. A few questions now can prevent a costly mistake.\nTell us about your decision through the link in bio.\n\n#duediligence #riskmanagement #business",
@@ -519,8 +469,8 @@
   ]
  },
  {
-  "id": "44_Fri-29-Jan_0900_post",
-  "when": "2027-01-29T09:00:00+05:30",
+  "id": "44_Mon-25-Jan_0900_post",
+  "when": "2027-01-25T09:00:00+05:30",
   "type": "post",
   "ai_label": true,
   "caption": "Tell us what is happening.\n\nYou don't need documents ready or the right words. A senior member of the team reads every enquiry personally, and we usually reply within 1 business day.\n\nStart a case through the link in bio.\n\n#riskintelligence #duediligence #business",
